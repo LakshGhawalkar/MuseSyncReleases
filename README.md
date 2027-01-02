@@ -25,8 +25,8 @@
 
 | Platform | Installer | Requirements |
 | :--- | :--- | :--- |
-| **Windows** | [`MuseSync-Setup-v1.6.2.exe`](https://github.com/LakshGhawalkar/MuseSyncReleases/releases/latest/download/MuseSync-Setup-v1.6.2.exe) | Windows 10 / 11 (64-bit) |
-| **macOS** | [`MuseSync-macOS-v1.6.2.dmg`](https://github.com/LakshGhawalkar/MuseSyncReleases/releases/latest/download/MuseSync-macOS-v1.6.2.dmg) | macOS 14+ (Universal) |
+| **Windows** | [`MuseSync-Setup-v1.6.3.exe`](https://github.com/LakshGhawalkar/MuseSyncReleases/releases/latest/download/MuseSync-Setup-v1.6.3.exe) | Windows 10 / 11 (64-bit) |
+| **macOS** | [`MuseSync-macOS-v1.6.3.dmg`](https://github.com/LakshGhawalkar/MuseSyncReleases/releases/latest/download/MuseSync-macOS-v1.6.3.dmg) | macOS 14+ (Universal) |
 
 > **Tip:** Installed apps check this repository automatically and show an in-app update banner whenever a new release drops.
 
